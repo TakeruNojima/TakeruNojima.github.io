@@ -1,0 +1,84 @@
+.cv {
+    opacity: 0;
+    animation: fadeIn 0.8s ease forwards;
+    font-family: Arial, sans-serif;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.name {
+    font-size: 2.5em;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: -5px;
+}
+
+.gmail-link, .github-link {
+    color: #1f1d3a;
+    
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+
+
+.content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.summary,
+.education,
+.projects,
+.skills {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin-top: 0;
+}
+
+.summary::before,
+.summary::after,
+.education::after,
+.projects::after,
+.skills::after {
+    content: "";
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: 3px;
+    background: black;
+    margin: 10px auto;
+}
+
+.skills::after {
+    margin-top: 30px;
+}
+
+.cv{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+section{
+    margin-bottom: 32px;
+}
+.header{
+    margin-bottom: 100px;
+}

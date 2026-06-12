@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+.introduction {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 85vh;
+    flex-direction: column;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background-color: #f8f7ff;
+}
+
+
+
+h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 5rem;
+    color: #1f1d3a;
+    letter-spacing: -0.04em;
+    margin-bottom: 24px;
+    text-align: center;
+    line-height: 1.05;
+    text-shadow: 0 10px 30px rgba(95, 87, 167, 0.12);
+    animation: fadeIn 2s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+#startButton {
+    padding: 12px 50px;
+    margin-left: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(135deg, #5b4ff3 0%, #7f6cfb 100%);
+    color: white;
+    border: none;
+    border-radius: 999px;
+    box-shadow: 0 18px 40px rgba(91, 79, 243, 0.18);
+    transition: transform 0.25s ease;
+    animation: fadeIn 4s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+#startButton:active {
+    transform: translateY(0);
+}
+
+.fade-out {
+    opacity: 0;
+}
